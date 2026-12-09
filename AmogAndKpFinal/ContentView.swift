@@ -10,12 +10,27 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            MeshGradient(
+                width: 3,
+                height: 3,
+                points: [
+                    [0.0, 0.0], [0.5, 0.0], [1.0, 0.0], // Top row
+                    [0.0, 0.5], [0.5, 0.5], [1.0, 0.5], // Middle row
+                    [0.0, 1.0], [0.5, 1.0], [1.0, 1.0]  // Bottom row
+                ],
+                colors: [
+                    .black,    .white, .yellow,
+                    .yellow, .black,   .white,
+                    .black, .white,  .yellow
+                ],
+                smoothsColors: true
+            )
+            .ignoresSafeArea()
         }
-        .padding()
+            
+
+        
+        
     }
 }
 
