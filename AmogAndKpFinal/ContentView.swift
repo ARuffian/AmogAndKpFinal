@@ -11,6 +11,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
             Text("Krystian")
+            Text("Porawski")
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
