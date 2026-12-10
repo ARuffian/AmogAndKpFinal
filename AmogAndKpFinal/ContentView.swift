@@ -12,19 +12,26 @@ struct ContentView: View {
     var body: some View {
         VStack {
             MeshGradient(
-                width: 3,
-                height: 3,
+                width: 6,
+                height: 6,
                 points: [
-                    [0.0, 0.0], [0.5, 0.0], [1.0, 0.0], // Top row
-                    [0.0, 0.5], [0.5, 0.5], [1.0, 0.5], // Middle row
-                    [0.0, 1.0], [0.5, 1.0], [1.0, 1.0]  // Bottom row
+                    [0.0, 0.0], [0.2, 0.0], [0.4, 0.0], [0.6, 0.0], [0.8, 0.0], [1.0, 0.0],// Top row
+                    [0.0, 0.2], [0.2, 0.2], [0.4, 0.2], [0.6, 0.2], [0.8, 0.2], [1.0, 0.2], // Middle row
+                    [0.0, 0.4], [0.2, 0.4], [0.4, 0.4], [0.6, 0.4], [0.8, 0.4], [1.0, 0.4],   // Bottom row
+                    [0.0, 0.6], [0.2, 0.6], [0.4, 0.6], [0.6, 0.6], [0.8, 0.6], [1.0, 0.6],
+                    [0.0, 0.8], [0.2, 0.8], [0.4, 0.8], [0.6, 0.8], [0.8, 0.8], [1.0, 0.8],
+                    [0.0, 1.0], [0.2, 1.0], [0.4, 1.0], [0.6, 1.0], [0.8, 1.0], [1.0, 1.0],
                 ],
                 colors: [
-                    .black,    .black, .black,
-                    AppData.shared.trans2, AppData.shared.trans1,   AppData.shared.trans2,
-                    AppData.shared.offYellow, AppData.shared.offYellow,  AppData.shared.offYellow
+                    .blue, .blue, .blue, AppData.shared.trans1, AppData.shared.trans2, .black,
+                    .blue, .blue, AppData.shared.trans1, AppData.shared.trans2, .black, .black,
+                    .blue, AppData.shared.trans1, AppData.shared.trans2, .black, .black, .black,
+                    AppData.shared.trans1, AppData.shared.trans2, .black, .black, .black, .cyan,
+                    AppData.shared.trans2, .black, .black, .black, .cyan, .cyan,
+                    .black, .black, .black, .cyan, .cyan, .cyan,
                 ],
-                smoothsColors: true
+                smoothsColors: true,
+                    colorSpace: .perceptual
             )
             .ignoresSafeArea()
             

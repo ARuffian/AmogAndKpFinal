@@ -4,10 +4,11 @@ import SwiftUI
 class AppData {
     static let shared = AppData()
     
-     var trans1 = Color(red: 191/255, green: 182/255, blue: 6/255)
-    // var goodPurple = Color(red: 110/255, green: 110/255, blue: 110/255) 191, 182, 6
-     var trans2 = Color(red: 110/255, green: 104/255, blue: 3/255)
-    // var cyrano = Color(red: 240/255, green: 156/255, blue: 15/255) 110, 104, 3 199, 188, 4
+     var trans1 = Color(red: 48/255, green: 157/255, blue: 252/255) // 48, 157, 252
+     var trans2 = Color(red: 70/255, green: 166/255, blue: 250/255) // 70, 166, 250
+    var trans3 = Color(red: 93/255, green: 178/255, blue: 252/255) // 93, 178, 252
+    var trans4 = Color(red: 110/255, green: 110/255, blue: 110/255)
+    var trans5 = Color(red: 110/255, green: 110/255, blue: 110/255)
     var offYellow = Color(red: 199/255, green: 188/255, blue: 4/255)
     var colors = ["Red", "Blue", "Green", "Orange", "Pink", "Black", "Purple", "Yellow", "N/A"]
     
