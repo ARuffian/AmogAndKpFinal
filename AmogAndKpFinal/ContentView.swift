@@ -8,14 +8,9 @@
 import SwiftUI
 
 struct ContentView: View {
+    
     var body: some View {
         VStack {
-            Text("Krystian")
-            Text("Porawski")
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
             MeshGradient(
                 width: 3,
                 height: 3,
@@ -25,13 +20,15 @@ struct ContentView: View {
                     [0.0, 1.0], [0.5, 1.0], [1.0, 1.0]  // Bottom row
                 ],
                 colors: [
-                    .black,    .white, .yellow,
-                    .yellow, .black,   .white,
-                    .black, .white,  .yellow
+                    .black,    .black, .black,
+                    AppData.shared.trans2, AppData.shared.trans1,   AppData.shared.trans2,
+                    AppData.shared.offYellow, AppData.shared.offYellow,  AppData.shared.offYellow
                 ],
                 smoothsColors: true
             )
             .ignoresSafeArea()
+            
+            
         }
             
 
