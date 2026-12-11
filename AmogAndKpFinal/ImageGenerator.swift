@@ -7,12 +7,21 @@
 
 import SwiftUI
 
-struct ImageGenerator: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+@Observable
+class ImageGenerator {
+    
+    private let imageNames: [String] = ["lemon", "cherries", "watermelon", "7", "david1", "david2", "amog"]
+    
+    var currentImage = ""
+    
+    init(){
+        pickRandomImage()
     }
-}
-
-#Preview {
-    ImageGenerator()
+    
+    func pickRandomImage(){
+        
+        let availableImages = imageNames.filter {$0 != currentImage}
+        currentImage = availableImages.randomElement() ?? imageNames.first ?? ""
+    }
+    
 }
