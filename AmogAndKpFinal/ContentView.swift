@@ -23,12 +23,12 @@ struct ContentView: View {
                     [0.0, 1.0], [0.2, 1.0], [0.4, 1.0], [0.6, 1.0], [0.8, 1.0], [1.0, 1.0],
                 ],
                 colors: [
-                    .blue, .blue, .blue, AppData.shared.trans1, AppData.shared.trans2, .black,
-                    .blue, .blue, AppData.shared.trans1, AppData.shared.trans2, .black, .black,
-                    .blue, AppData.shared.trans1, AppData.shared.trans2, .black, .black, .black,
-                    AppData.shared.trans1, AppData.shared.trans2, .black, .black, .black, .cyan,
-                    AppData.shared.trans2, .black, .black, .black, .cyan, .cyan,
-                    .black, .black, .black, .cyan, .cyan, .cyan,
+                    .blue, .blue, .blue, AppData.shared.trans1, AppData.shared.trans2, AppData.shared.trans4,
+                    .blue, .blue, AppData.shared.trans1, AppData.shared.trans2, AppData.shared.trans4, AppData.shared.trans5,
+                    .blue, AppData.shared.trans1, AppData.shared.trans2, AppData.shared.trans4, AppData.shared.trans5, AppData.shared.trans6,
+                    AppData.shared.trans1, AppData.shared.trans2, AppData.shared.trans4, AppData.shared.trans5, AppData.shared.trans6, AppData.shared.end,
+                    AppData.shared.trans2, AppData.shared.trans4, AppData.shared.trans5, AppData.shared.trans6, AppData.shared.end, AppData.shared.end,
+                    AppData.shared.trans4, AppData.shared.trans5, AppData.shared.trans6, AppData.shared.end, AppData.shared.end, AppData.shared.end,
                 ],
                 smoothsColors: true,
                     colorSpace: .perceptual
