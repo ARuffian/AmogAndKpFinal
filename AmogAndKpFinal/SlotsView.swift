@@ -150,8 +150,8 @@ struct SlotsView: View {
         
         if first == "7" && second == "7" && third == "7" {
             
-            credits += 250
-            message = "7's Jackpot! +250"
+            credits += 2000
+            message = "7's Jackpot! +2000"
     }
         
         else if first == second && second == third {
@@ -162,8 +162,15 @@ struct SlotsView: View {
         }
         
         else if first == second || first == third || second == third{
-         credits += 20
-            message = "Double Match! +20"
+         credits += 25
+            message = "Double Match! +25"
+        }
+        else if (first == "amog" || first == "david1" || first == "david2") &&
+                (second == "amog" || second == "david1" || second == "david2") &&
+                (third == "amog" || third == "david1" || third == "david2") {
+
+            credits += 300
+            message = "Secret Jackpot! +300"
         }
         
         else{
