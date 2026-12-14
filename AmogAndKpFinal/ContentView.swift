@@ -55,6 +55,13 @@ struct ContentView: View {
     
             }
             
+            NavigationStack{
+                NavigationLink("HERE", destination: SlotsView())
+            }//end of navstack
+            
+            
+            
+            
         }
             
 

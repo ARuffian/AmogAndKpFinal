@@ -20,8 +20,8 @@ class ImageGenerator {
     
     func pickRandomImage(){
         
-        let availableImages = imageNames.filter {$0 != currentImage}
-        currentImage = availableImages.randomElement() ?? imageNames.first ?? ""
+        let avaliableImages = imageNames.filter {$0 != currentImage}
+        currentImage = avaliableImages.randomElement() ?? imageNames.first ?? ""
     }
     
 }
