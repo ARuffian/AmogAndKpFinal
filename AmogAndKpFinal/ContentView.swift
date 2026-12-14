@@ -36,6 +36,13 @@ struct ContentView: View {
             .ignoresSafeArea()
             
             
+            NavigationStack{
+                NavigationLink("HERE", destination: SlotsView())
+            }//end of navstack
+            
+            
+            
+            
         }
             
 
