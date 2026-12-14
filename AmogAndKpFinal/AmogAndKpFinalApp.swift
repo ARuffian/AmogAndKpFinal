@@ -11,7 +11,11 @@ import SwiftUI
 struct AmogAndKpFinalApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ZStack{
+                AppBackground()
+                
+                ContentView()
+            }
         }
     }
 }

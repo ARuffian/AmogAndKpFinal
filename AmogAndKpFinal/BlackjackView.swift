@@ -33,6 +33,10 @@ struct BlackjackView: View {
                     colorSpace: .perceptual
             )
             .ignoresSafeArea()
+            
+            
+            
+            
         }
     }
 }

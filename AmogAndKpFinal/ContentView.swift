@@ -8,20 +8,17 @@
 import SwiftUI
 
 struct ContentView: View {
-    
     var body: some View {
-        VStack {
-            ZStack{
-                
-                
-                
+        NavigationStack {
+            ZStack {
+                // 1. Background layer fills the entire screen
                 MeshGradient(
                     width: 6,
                     height: 6,
                     points: [
-                        [0.0, 0.0], [0.2, 0.0], [0.4, 0.0], [0.6, 0.0], [0.8, 0.0], [1.0, 0.0],// Top row
-                        [0.0, 0.2], [0.2, 0.2], [0.4, 0.2], [0.6, 0.2], [0.8, 0.2], [1.0, 0.2], // Middle row
-                        [0.0, 0.4], [0.2, 0.4], [0.4, 0.4], [0.6, 0.4], [0.8, 0.4], [1.0, 0.4],   // Bottom row
+                        [0.0, 0.0], [0.2, 0.0], [0.4, 0.0], [0.6, 0.0], [0.8, 0.0], [1.0, 0.0],
+                        [0.0, 0.2], [0.2, 0.2], [0.4, 0.2], [0.6, 0.2], [0.8, 0.2], [1.0, 0.2],
+                        [0.0, 0.4], [0.2, 0.4], [0.4, 0.4], [0.6, 0.4], [0.8, 0.4], [1.0, 0.4],
                         [0.0, 0.6], [0.2, 0.6], [0.4, 0.6], [0.6, 0.6], [0.8, 0.6], [1.0, 0.6],
                         [0.0, 0.8], [0.2, 0.8], [0.4, 0.8], [0.6, 0.8], [0.8, 0.8], [1.0, 0.8],
                         [0.0, 1.0], [0.2, 1.0], [0.4, 1.0], [0.6, 1.0], [0.8, 1.0], [1.0, 1.0],
@@ -38,35 +35,24 @@ struct ContentView: View {
                     colorSpace: .perceptual
                 )
                 .ignoresSafeArea()
-                VStack{
+                
+                // 2. All your foreground content & NavigationLinks live together here
+                VStack(spacing: 16) {
                     Text("g")
                     Text("h")
-                    NavigationLink("Blackjack"){
+                    
+                    NavigationLink("Blackjack") {
                         BlackjackView()
                     }
                     
-                    
-                    
-                    
-                    
-                    
+                    NavigationLink("HERE") {
+                        SlotsView()
+                    }
                 }
-                
-    
             }
-            
-            NavigationStack{
-                NavigationLink("HERE", destination: SlotsView())
-            }//end of navstack
-            
-            
-            
-            
+            // 3. Clears the NavigationStack's default background
+            .containerBackground(.clear, for: .navigation)
         }
-            
-
-        
-        
     }
 }
 
