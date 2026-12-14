@@ -11,7 +11,7 @@ class AppData {
     var trans5 = Color(red: 115/255, green: 223/255, blue: 250/255) // 115, 223, 250
     var trans6 = Color(red: 77/255, green: 241/255, blue: 250/255) // 77, 241, 250
     var end = Color(red: 64/255, green: 245/255, blue: 255/255) // 64, 245, 255
-    var colors = ["Red", "Blue", "Green", "Orange", "Pink", "Black", "Purple", "Yellow", "N/A"]
+    
     
     
     private init() {} // Prevents creating duplicate instances
