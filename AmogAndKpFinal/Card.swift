@@ -6,9 +6,15 @@
 //
 
 import Foundation
-class Card {
+
+class Card: Identifiable {
     var suit = ""
     var number = 0
-    var faceCard = ""
+    var image = ""
     
+    init(suit: String = "", number: Int = 0, image: String = "") {
+        self.suit = suit
+        self.number = number
+        self.image = image
+    }
 }
