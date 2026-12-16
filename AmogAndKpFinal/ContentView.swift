@@ -38,16 +38,19 @@ struct ContentView: View {
                 
                 // 2. All your foreground content & NavigationLinks live together here
                 VStack(spacing: 16) {
-                    Text("g")
-                    Text("h")
-                    
+                  
+                    Spacer()
+                    Spacer()
                     NavigationLink("Blackjack") {
                         BlackjackView()
                     }
+                    Spacer()
                     
-                    NavigationLink("HERE") {
+                    NavigationLink("Slots") {
                         SlotsView()
                     }
+                    Spacer()
+                    
                 }
             }
             // 3. Clears the NavigationStack's default background
