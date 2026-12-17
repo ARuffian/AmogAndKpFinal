@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                // 1. Background layer fills the entire screen
+               
                 MeshGradient(
                     width: 6,
                     height: 6,
@@ -36,20 +36,57 @@ struct ContentView: View {
                 )
                 .ignoresSafeArea()
                 
-                // 2. All your foreground content & NavigationLinks live together here
+               
                 VStack(spacing: 16) {
                   
-                    Spacer()
-                    Spacer()
-                    NavigationLink("Blackjack") {
-                        BlackjackView()
-                    }
-                    Spacer()
+                    // space in this line below is VERY intentional, do not remove
+                    Text("Aaron and Krystian's       Big Baller Casino")
+                        .font(.largeTitle)
+                        .fontDesign(.serif)
+                        .multilineTextAlignment(.center)
+                        .padding(.bottom, 50)
                     
-                    NavigationLink("Slots") {
-                        SlotsView()
+                    NavigationLink {
+                        BlackjackView()
+                    } label: {
+                        Text("Blackjack")
+                            .font(.title2)
+                            .fontDesign(.serif)
+                            .frame(maxWidth: 220)
+                            .padding(.vertical, 20)
                     }
-                    Spacer()
+                    .buttonStyle(.borderedProminent)
+                    .tint(.black)
+                    .foregroundStyle(.white)
+
+                    
+
+                    NavigationLink {
+                        SlotsView()
+                    } label: {
+                        Text("Slots")
+                            .font(.title2)
+                            .fontDesign(.serif)
+                            .frame(maxWidth: 220)
+                            .padding(.vertical, 20)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(.black)
+                    .foregroundStyle(.white)
+                    
+                    
+                    NavigationLink {
+                        SoulView()
+                    } label: {
+                        Text("Make Money")
+                            .font(.title2)
+                            .fontDesign(.serif)
+                            .frame(maxWidth: 220)
+                            .padding(.vertical, 20)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(.black)
+                    .foregroundStyle(.white)
                     
                 }
             }
