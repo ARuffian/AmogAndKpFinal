@@ -194,8 +194,8 @@ struct SlotsView: View {
         }
         
         else if first == second || first == third || second == third{
-            AppData.shared.playerBalance += 25
-            message = "Double Match! +25"
+            AppData.shared.playerBalance += 50
+            message = "Double Match! +50"
         }
         else if (first == "amog" || first == "david1" || first == "david2") &&
                 (second == "amog" || second == "david1" || second == "david2") &&
